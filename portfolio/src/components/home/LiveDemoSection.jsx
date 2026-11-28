@@ -17,7 +17,7 @@ export default function LiveDemoSection() {
     )
 
     return (
-        <section id="live-demo" className="bg-base-200 px-4 py-16 md:py-24" aria-labelledby="live-demo-heading">
+        <section id="live-demo" className="bg-base-200 px-4 py-12 md:py-24" aria-labelledby="live-demo-heading">
             <div className="mx-auto w-full max-w-6xl">
             <h2 id="live-demo-heading" className="mb-6 text-4xl font-bold md:text-5xl">Live Demo</h2>
             <div className="aura aura-glow w-full text-primary">
@@ -45,7 +45,14 @@ export default function LiveDemoSection() {
                             )
                         })}
                         <iframe
-                            className="h-200 w-full border-0 bg-base-200"
+                            // Was a fixed 800px (h-200) at every size, so on
+                            // a phone the demo alone was taller than the
+                            // viewport and the project-switch buttons below
+                            // it were a long scroll away. On mobile use 60%
+                            // of the dynamic viewport height (min 320px, so
+                            // short screens still get a usable demo); desktop
+                            // keeps the full 800px.
+                            className="h-[60dvh] min-h-80 w-full border-0 bg-base-200 md:h-200"
                             src={activeProject.liveDemoLink}
                             title={activeProject.title}
                         />
