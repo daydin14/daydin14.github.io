@@ -11,6 +11,13 @@
 
 # Commit History
 
+### Version 2.1.1
+
+- Mobile View Bug Fixes:
+  - Theme Picker DropDown Button
+  - Adjust Projects viewport to fix hidden projects
+  - Made Live Demo Section view height more user friendly
+
 ### Version 2.1.0
 
 - Update active project to Terminal and enhance button styling in LiveDemoSection
