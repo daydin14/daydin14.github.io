@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { useCallback, useEffect, useId, useMemo, useRef, useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
 import { useSearchParams } from 'react-router-dom';
 import ProjectDetails from '../../data/projects';
@@ -119,6 +119,34 @@ function ProjectCard({ project, onOpen }) {
   );
 }
 
+function ProjectAccordionItem({ project, open, onToggle, onOpen }) {
+  const panelId = useId();
+
+  return (
+    <div className={`collapse collapse-arrow bg-base-200 shadow-md ${open ? 'collapse-open' : 'collapse-close'}`}>
+      <button
+        type="button"
+        className="collapse-title w-full text-left text-lg font-semibold"
+        aria-expanded={open}
+        aria-controls={panelId}
+        onClick={onToggle}
+      >
+        {project.title}
+      </button>
+      <div id={panelId} className="collapse-content">
+        <ProjectPreview project={project} />
+        <p className="mt-3 text-base-content/80">{project.shortDescription}</p>
+        <div className="mt-4 flex flex-wrap items-center justify-end gap-2">
+          <button type="button" className="btn btn-sm btn-outline" onClick={() => onOpen(project)}>
+            View details
+          </button>
+          <ProjectLinks project={project} />
+        </div>
+      </div>
+    </div>
+  );
+}
+
 export default function ProjectsSection() {
   const [searchParams, setSearchParams] = useSearchParams();
   const categoryParam = searchParams.get('category');
@@ -129,6 +157,7 @@ export default function ProjectsSection() {
   const techSlugs = useMemo(() => parseTechParam(techParam), [techParam]);
   const [page, setPage] = useState(0);
   const [selectedProject, setSelectedProject] = useState(null);
+  const [openProjectKey, setOpenProjectKey] = useState(null);
   const closeModal = useCallback(() => setSelectedProject(null), []);
   const drag = useRef({ x: 0 });
   const featuredOrder = useMemo(
@@ -155,6 +184,7 @@ export default function ProjectsSection() {
 
   useEffect(() => {
     setPage(0);
+    setOpenProjectKey(null);
   }, [category, techParam, sort]);
 
   function updateQuery(updates) {
@@ -235,10 +265,19 @@ export default function ProjectsSection() {
         />
         {filteredProjects.length === 0 ? empty : (
           <>
-            <div className="grid min-w-0 items-stretch gap-6 sm:grid-cols-2 md:hidden">
-              {filteredProjects.map((project) => (
-                <ProjectCard key={`${project.category}-${project.title}`} project={project} onOpen={setSelectedProject} />
-              ))}
+            <div className="flex flex-col gap-3 md:hidden">
+              {filteredProjects.map((project) => {
+                const key = `${project.category}-${project.title}`;
+                return (
+                  <ProjectAccordionItem
+                    key={key}
+                    project={project}
+                    open={openProjectKey === key}
+                    onToggle={() => setOpenProjectKey(openProjectKey === key ? null : key)}
+                    onOpen={setSelectedProject}
+                  />
+                );
+              })}
             </div>
             <div className="hidden md:block">
               <div className="flex items-center gap-3">
