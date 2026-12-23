@@ -26,6 +26,10 @@ const TECH_CATALOG = [
   { slug: 'mysql', label: 'MySQL', aliases: ['mysql'] },
   { slug: 'postgresql', label: 'PostgreSQL', aliases: ['postgresql', 'postgres', 'psql'] },
   { slug: 'unreal', label: 'Unreal Engine', aliases: ['unreal engine', 'unreal', 'ue4'] },
+  { slug: 'zustand', label: 'Zustand', aliases: ['zustand'] },
+  { slug: 'fuse', label: 'Fuse.js', aliases: ['fuse.js', 'fusejs', 'fuse js', 'fuse'] },
+  { slug: 'socketio', label: 'Socket.IO', aliases: ['socket.io', 'socketio', 'socket io'] },
+  { slug: 'railway', label: 'Railway', aliases: ['railway'] },
 ];
 
 const TECH_BY_SLUG = new Map(TECH_CATALOG.map((tag) => [tag.slug, tag]));

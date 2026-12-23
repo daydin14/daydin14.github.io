@@ -12,8 +12,36 @@ import JokerBlazorMobile from '../assets/images/project-cards/joker-blazor-mobil
 import WhatsAppClone from '../assets/images/project-cards/whatsapp-clone.png'
 import GuessNumberGame from '../assets/images/project-cards/guess-number-game.png'
 import Terminal from '../assets/images/project-cards/terminal.png'
+import PowerPanel from '../assets/images/project-cards/power-panel.webp'
+import PowerPanelMobile from '../assets/images/project-cards/power-panel-mobile.webp'
+import FlowChat from '../assets/images/project-cards/flow-chat.webp'
+import FlowChatMobile from '../assets/images/project-cards/flow-chat-mobile.webp'
 
 export const RecentProjects = [
+    {
+        date: '2026-12-23',
+        tags: ['React', 'Vite', 'TypeScript', 'Tailwind CSS', 'daisyUI', 'Zustand', 'Fuse.js'],
+        image: PowerPanel,
+        imageMobile: PowerPanelMobile,
+        title: "Dave's Power Panel",
+        shortDescription: 'Offline-first electrical study and field-reference PWA with 9 sections, including Ohmbook, Circuit Academy, NEC load calculators, and WireGuide.',
+        longDescription: "Dave's Power Panel is an offline-first electrical study and field-reference PWA with 9 sections: Ohmbook, Spark Notes, Circuit Academy with timed mock exams, Junction interactive SVG diagrams, 10 NEC Load Calc calculators, Codebook, WireGuide, Grounded troubleshooting, and Toolbelt. It is built with React 19, Vite, TypeScript, Tailwind CSS v4, DaisyUI v5, Zustand, and Fuse.js. It is deployed on GitHub Pages.",
+        githubRepoLink: 'https://github.com/daydin14/power-panel',
+        liveDemoLink: 'https://daydin14.github.io/power-panel/',
+        favicon: 'https://daydin14.github.io/power-panel/favicon.svg',
+    },
+    {
+        date: '2026-12-23',
+        tags: ['React', 'Vite', 'Tailwind CSS', 'daisyUI', 'TypeScript', 'Firebase', 'Socket.IO', 'Express', 'MongoDB', 'Railway'],
+        image: FlowChat,
+        imageMobile: FlowChatMobile,
+        title: "Dave's Flow Chat",
+        shortDescription: 'Real-time full-stack messaging app with Firebase Auth, Socket.IO live chat, and a React client on GitHub Pages.',
+        longDescription: "Dave's Flow Chat is a real-time full-stack messaging app. Firebase Auth handles sign-in, Socket.IO carries live chat, and the Express, TypeScript, and MongoDB backend runs on Railway. The React 19, Vite, Tailwind CSS, and DaisyUI client is deployed on GitHub Pages.",
+        githubRepoLink: 'https://github.com/daydin14/flow-chat',
+        liveDemoLink: 'https://daydin14.github.io/flow-chat/',
+        favicon: 'https://daydin14.github.io/flow-chat/icons/icon-192.png',
+    },
     {
         tags: ['React', 'TypeScript', 'Vite', 'Tailwind CSS', 'daisyUI'],
         image: FileConverter,
