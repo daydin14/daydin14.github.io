@@ -16,8 +16,22 @@ import PowerPanel from '../assets/images/project-cards/power-panel.webp'
 import PowerPanelMobile from '../assets/images/project-cards/power-panel-mobile.webp'
 import FlowChat from '../assets/images/project-cards/flow-chat.webp'
 import FlowChatMobile from '../assets/images/project-cards/flow-chat-mobile.webp'
+import GhNexus from '../assets/images/project-cards/gh-nexus.webp'
+import GhNexusMobile from '../assets/images/project-cards/gh-nexus-mobile.webp'
 
 export const RecentProjects = [
+    {
+        date: '2026-12-29',
+        tags: ['TypeScript', 'React', 'Vite', 'GitHub API'],
+        image: GhNexus,
+        imageMobile: GhNexusMobile,
+        title: 'gh-nexus',
+        shortDescription: 'GitHub Dev Dashboard with charts and metrics for any GitHub user, including repositories, Pages sites, Actions runs, and watchlists. No login required.',
+        longDescription: 'gh-nexus is a GitHub Dev Dashboard with charts and metrics for any GitHub user, including repositories, GitHub Pages sites, Actions runs, deploy frequency, CI health, repo health scores, side-by-side user comparison, and watchlists. No login is required. It is built with TypeScript, React, and Vite, and reads public data from the GitHub API. It is deployed on GitHub Pages.',
+        githubRepoLink: 'https://github.com/daydin14/gh-nexus',
+        liveDemoLink: 'https://daydin14.github.io/gh-nexus/',
+        favicon: 'https://daydin14.github.io/gh-nexus/favicon.svg',
+    },
     {
         date: '2026-12-23',
         tags: ['React', 'Vite', 'TypeScript', 'Tailwind CSS', 'daisyUI', 'Zustand', 'Fuse.js'],
