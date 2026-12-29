@@ -25,3 +25,18 @@ export function trackPageView(page) {
   lastPage = page;
   ReactGA.send({ hitType: 'pageview', page });
 }
+
+export function trackEvent(name, params = {}) {
+  if (!name) return;
+  if (!started) initAnalytics();
+
+  if (gaReady) {
+    ReactGA.event(name, params);
+    return;
+  }
+
+  if (googleTagManagerId && typeof window !== 'undefined') {
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({ event: name, ...params });
+  }
+}

@@ -30,6 +30,7 @@ const TECH_CATALOG = [
   { slug: 'fuse', label: 'Fuse.js', aliases: ['fuse.js', 'fusejs', 'fuse js', 'fuse'] },
   { slug: 'socketio', label: 'Socket.IO', aliases: ['socket.io', 'socketio', 'socket io'] },
   { slug: 'railway', label: 'Railway', aliases: ['railway'] },
+  { slug: 'github-api', label: 'GitHub API', aliases: ['github api', 'github-api', 'githubapi'] },
 ];
 
 const TECH_BY_SLUG = new Map(TECH_CATALOG.map((tag) => [tag.slug, tag]));
