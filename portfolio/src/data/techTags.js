@@ -11,7 +11,6 @@ const TECH_CATALOG = [
   { slug: 'react-native', label: 'React Native', aliases: ['react native', 'react-native', 'reactnative'] },
   { slug: 'blazor', label: 'Blazor', aliases: ['blazor'] },
   { slug: 'dotnet', label: '.NET', aliases: ['.net', 'dotnet', 'dot net', 'dot-net', 'asp.net', 'aspnet', 'asp net'] },
-  { slug: 'node', label: 'Node', aliases: ['node', 'node.js', 'nodejs', 'node js'] },
   { slug: 'express', label: 'Express', aliases: ['express', 'express.js', 'expressjs', 'express js'] },
   { slug: 'django', label: 'Django', aliases: ['django'] },
   { slug: 'vite', label: 'Vite', aliases: ['vite'] },
