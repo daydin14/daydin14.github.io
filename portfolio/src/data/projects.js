@@ -18,8 +18,22 @@ import FlowChat from '../assets/images/project-cards/flow-chat.webp'
 import FlowChatMobile from '../assets/images/project-cards/flow-chat-mobile.webp'
 import GhNexus from '../assets/images/project-cards/gh-nexus.webp'
 import GhNexusMobile from '../assets/images/project-cards/gh-nexus-mobile.webp'
+import AnimeTracker from '../assets/images/project-cards/anime-tracker.webp'
+import AnimeTrackerMobile from '../assets/images/project-cards/anime-tracker-mobile.webp'
 
 export const RecentProjects = [
+    {
+        date: '2026-12-30',
+        tags: ['TypeScript', 'React', 'Vite', 'Tailwind CSS', 'daisyUI', 'Zustand', 'AniList'],
+        image: AnimeTracker,
+        imageMobile: AnimeTrackerMobile,
+        title: "Dave's Anime Tracker",
+        shortDescription: 'Personal anime tracker PWA for searching AniList titles, browsing trending and seasonal anime, and keeping watch lists in the browser. No account or backend.',
+        longDescription: "Dave's Anime Tracker is a personal anime tracker PWA. It uses AniList GraphQL data for search, a home page with trending, seasonal, and popular titles, seasonal and airing calendar views, and detail pages. Personal watch lists support scores and an entry editor, plus a dashboard and import from MyAnimeList XML, AniList JSON, or CSV. Lists are stored in the browser with no backend. It is built with Vite, React, TypeScript, Tailwind CSS, DaisyUI, and Zustand, and deployed on GitHub Pages.",
+        githubRepoLink: 'https://github.com/daydin14/anime-tracker',
+        liveDemoLink: 'https://daydin14.github.io/anime-tracker/',
+        favicon: 'https://daydin14.github.io/anime-tracker/favicon.svg',
+    },
     {
         date: '2026-12-29',
         tags: ['TypeScript', 'React', 'Vite', 'GitHub API'],
